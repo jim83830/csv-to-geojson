@@ -1,0 +1,41 @@
+# 環境變數 / 機密
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 資料檔
+*.csv
+*.geojson
+*.pdf
+*.xlsx
+*.xls
+
+# IDE / 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 專案子目錄（暫不上 git）
+文化共榮/
+勞動福祉/
+說明會文件/
